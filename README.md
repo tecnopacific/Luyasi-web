@@ -1,7 +1,8 @@
 # Luyasi web
 
 Sitio de Luyasi, la app de acompañamiento espiritual con IA. Next.js 16 con
-exportación estática (`output: "export"`), sin servidor. Solo en español.
+exportación estática (`output: "export"`), sin servidor. En español y en
+inglés; la app solo está en español.
 
 ## Ejecutar y compilar
 
@@ -28,7 +29,24 @@ AWS_PROFILE=luyasi scripts/deploy.sh   # compila, sube y limpia la caché
 - `/soporte` — Preguntas frecuentes y contacto
 - `/privacidad` — Política de privacidad
 - `/terminos` — Términos y condiciones
+- `/en`, `/en/help`, `/en/support`, `/en/privacy`, `/en/terms`,
+  `/en/delete-account` — Las mismas, en inglés
 - `/eliminar-cuenta` — Canal web para pedir el borrado (lo exigen las tiendas)
+
+## Idiomas
+
+Como en yukiia-web: español en la raíz, con sus URL publicadas (la app y las
+tiendas enlazan a ellas), e inglés bajo `/en`.
+
+- Un solo layout raíz: cambiar de idioma no recarga y conserva el punto de
+  lectura. `scripts/prepare-static.mjs` pone `lang="en"` en el HTML de `/en`.
+- `lib/i18n.ts`: pares de rutas, elección automática según el navegador (manda
+  lo elegido con el selector) y textos del encabezado y el pie.
+- `lib/content/`: textos de cada página en los dos idiomas. Al cambiar uno, se
+  cambia el otro. Los ids de sección son los mismos.
+- En los documentos legales prevalece el español.
+- `lib/help-lines-en.ts`: inglés de las líneas de ayuda. Un texto nuevo en
+  `help-lines.json` sin traducir se muestra en español.
 
 ## Pendiente
 
@@ -58,7 +76,7 @@ Además:
   Si la app cambia, se regeneran; no usar maquetas dibujadas.
 - Sin líneas divisorias, tarjetas, sombras, degradados ni viñetas. La opción
   elegida o la página actual se marca con un subrayado terracota.
-- Las insignias de App Store y Google Play son las oficiales en español
+- Las insignias de App Store y Google Play son las oficiales de cada idioma
   (`public/stores/`) y se muestran siempre; sin enlace en `app/config.ts`, no
   llevan a ninguna parte.
 - El pie de página repite los arcos del hero en el tono del fondo: el abrazo

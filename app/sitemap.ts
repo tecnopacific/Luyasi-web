@@ -1,12 +1,17 @@
 import type { MetadataRoute } from "next";
 
+import { locales, localePath, pages } from "@/lib/i18n";
 import { site } from "./config";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return ["", "/ayuda", "/soporte", "/privacidad", "/terminos", "/eliminar-cuenta"].map((path) => ({
-    url: `${site.domain}${path}`,
-    lastModified: site.legalUpdated,
-  }));
+  const url = (path: string) => `${site.domain}${path === "/" ? "" : path}`;
+  return locales.flatMap((locale) =>
+    pages.map((path) => ({
+      url: url(localePath(locale, path)),
+      lastModified: site.legalUpdated,
+      alternates: { languages: { es: url(path), en: url(localePath("en", path)) } },
+    })),
+  );
 }

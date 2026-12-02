@@ -2,7 +2,9 @@
 
 import { useState } from "react";
 
+import { helpLineEnglish } from "@/lib/help-lines-en";
 import catalog from "@/lib/help-lines.json";
+import type { Locale } from "@/lib/i18n";
 
 type Line = { name: string; number: string; detail: string; dial?: string };
 
@@ -10,18 +12,31 @@ type Line = { name: string; number: string; detail: string; dial?: string };
 // muestra la app. Mantenerlas iguales.
 const countries = catalog.countries;
 
+const copy = {
+  es: {
+    country: "Tu país",
+    note: "Estamos verificando cada número antes del lanzamiento. Si una línea no responde, llama a emergencias.",
+  },
+  en: {
+    country: "Your country",
+    note: "We are verifying every number before launch. If a line doesn’t answer, call emergency services.",
+  },
+} satisfies Record<Locale, unknown>;
+
 function telHref(line: Line) {
   return `tel:${(line.dial ?? line.number).replace(/[^\d*+#]/g, "")}`;
 }
 
-export function HelpLines({ compact = false }: { compact?: boolean }) {
+export function HelpLines({ locale, compact = false }: { locale: Locale; compact?: boolean }) {
+  const t = copy[locale];
+  const text = (value: string) => (locale === "en" ? helpLineEnglish(value) : value);
   const [code, setCode] = useState<string>(countries[0]!.code);
   const country = countries.find((c) => c.code === code) ?? countries[0]!;
 
   return (
     <div className={compact ? "help-lines help-lines-compact" : "help-lines"}>
       <fieldset className="country-picker">
-        <legend>Tu país</legend>
+        <legend>{t.country}</legend>
         {countries.map((c) => (
           <label key={c.code} className="country-option">
             <input
@@ -31,7 +46,7 @@ export function HelpLines({ compact = false }: { compact?: boolean }) {
               checked={c.code === code}
               onChange={() => setCode(c.code)}
             />
-            <span>{c.name}</span>
+            <span>{text(c.name)}</span>
           </label>
         ))}
       </fieldset>
@@ -40,17 +55,15 @@ export function HelpLines({ compact = false }: { compact?: boolean }) {
         {[country.emergency, ...country.lines].map((line: Line, i) => (
           <li key={line.name + line.number}>
             <a className={i === 0 ? "call call-primary" : "call"} href={telHref(line)}>
-              <span className="call-name">{line.name}</span>
-              <span className="call-number">{line.number}</span>
-              <span className="call-detail">{line.detail}</span>
+              <span className="call-name">{text(line.name)}</span>
+              <span className="call-number">{text(line.number)}</span>
+              <span className="call-detail">{text(line.detail)}</span>
             </a>
           </li>
         ))}
       </ul>
       {!catalog.verified ? (
-        <p className="help-note">
-          Estamos verificando cada número antes del lanzamiento. Si una línea no responde, llama a emergencias.
-        </p>
+        <p className="help-note">{t.note}</p>
       ) : null}
     </div>
   );

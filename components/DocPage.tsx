@@ -1,50 +1,48 @@
 import Link from "next/link";
 
-import { legalLinks } from "@/app/config";
+import type { DocCopy } from "@/lib/content/types";
+import { chrome, localePath, type Locale } from "@/lib/i18n";
 
-const dateFormat = new Intl.DateTimeFormat("es-CO", {
-  day: "numeric",
-  month: "long",
-  year: "numeric",
-  timeZone: "UTC",
-});
-
-export function DocPage({
-  path,
-  title,
-  summary,
-  updated,
-  children,
-}: {
-  path: string;
-  title: string;
-  summary: string;
-  updated?: string;
-  children: React.ReactNode;
-}) {
+export function DocPage({ doc, locale }: { doc: DocCopy; locale: Locale }) {
+  const t = chrome[locale];
+  const { heading, summary, Body } = doc[locale];
   return (
     <main id="contenido">
       <div className="doc-hero">
         <div className="doc-hero-inner">
-          <h1>{title}</h1>
+          <h1>{heading}</h1>
           <p>{summary}</p>
-          {updated ? (
+          {doc.updated ? (
             <p className="doc-updated">
-              Última actualización: <time dateTime={updated}>{dateFormat.format(new Date(updated))}</time>
+              {t.updated}{" "}
+              <time dateTime={doc.updated}>
+                {new Intl.DateTimeFormat(t.dateLocale, {
+                  day: "numeric",
+                  month: "long",
+                  year: "numeric",
+                  timeZone: "UTC",
+                }).format(new Date(doc.updated))}
+              </time>
+              {t.translationNote ? (
+                <>
+                  <br />
+                  {t.translationNote}
+                </>
+              ) : null}
             </p>
           ) : null}
         </div>
       </div>
       <div className="doc-layout">
-        <nav className="doc-aside" aria-label="Documentos">
-          {legalLinks.map((item) => (
-            <Link key={item.href} href={item.href} aria-current={item.href === path ? "page" : undefined}>
-              {item.label}
+        <nav className="doc-aside" aria-label={t.documents}>
+          {Object.entries(t.links).map(([href, label]) => (
+            <Link key={href} href={localePath(locale, href)} aria-current={href === doc.path ? "page" : undefined}>
+              {label}
             </Link>
           ))}
         </nav>
         <article className="doc">
-          {children}
+          <Body />
         </article>
       </div>
     </main>

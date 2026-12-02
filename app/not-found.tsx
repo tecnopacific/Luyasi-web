@@ -1,18 +1,9 @@
-import Link from "next/link";
+import type { Metadata } from "next";
 
-import { AbrazoMark } from "@/components/Abrazo";
+import { NotFoundView } from "@/components/NotFoundView";
+
+export const metadata: Metadata = { title: "Página no encontrada" };
 
 export default function NotFound() {
-  return (
-    <main id="contenido" className="not-found">
-      <div>
-        <AbrazoMark size={96} />
-        <h1>Esta página no existe</h1>
-        <p>Puede que el enlace esté mal escrito o que la página se haya movido.</p>
-        <Link href="/" className="text-link">
-          Volver al inicio
-        </Link>
-      </div>
-    </main>
-  );
+  return <NotFoundView />;
 }

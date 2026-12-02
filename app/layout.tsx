@@ -1,8 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import { Nunito } from "next/font/google";
 
+import { LanguageSync } from "@/components/LanguageSync";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { SkipLink } from "@/components/SkipLink";
+import { homeCopy } from "@/lib/content/home";
+import { languageRedirectScript } from "@/lib/i18n";
 import { site } from "./config";
 import "./globals.css";
 
@@ -15,27 +19,14 @@ const nunito = Nunito({
   variable: "--font-nunito",
 });
 
-const description =
-  "Luyasi es un acompañante espiritual con IA que te escucha a cualquier hora, desde cualquier creencia o sin ninguna. En español, para iPhone y Android.";
+const { title, description } = homeCopy.es;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.domain),
-  title: {
-    default: "Luyasi: un espacio para escucharte",
-    template: "%s | Luyasi",
-  },
+  title: { default: title, template: "%s | Luyasi" },
   description,
   applicationName: "Luyasi",
-  openGraph: {
-    type: "website",
-    locale: "es_419",
-    siteName: "Luyasi",
-    title: "Luyasi: un espacio para escucharte",
-    description,
-    images: [{ url: "/brand/luyasi-symbol.png", width: 512, height: 512, alt: "Símbolo de Luyasi" }],
-  },
   twitter: { card: "summary" },
-  alternates: { canonical: "/" },
 };
 
 export const viewport: Viewport = {
@@ -46,16 +37,20 @@ export const viewport: Viewport = {
   colorScheme: "light dark",
 };
 
+// Un solo layout para los dos idiomas: cambiar de idioma es una navegación en
+// cliente. scripts/prepare-static.mjs pone lang="en" en el HTML de /en.
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es" className={nunito.variable}>
+    <html lang="es" className={nunito.variable} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: languageRedirectScript() }} />
+      </head>
       <body>
-        <a className="skip-link" href="#contenido">
-          Saltar al contenido
-        </a>
+        <SkipLink />
         <SiteHeader />
         {children}
         <SiteFooter />
+        <LanguageSync />
       </body>
     </html>
   );

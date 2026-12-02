@@ -19,17 +19,3 @@ export const site = {
   appStoreUrl: "",
   playStoreUrl: "",
 } as const;
-
-export const nav = [
-  { href: "/#como-funciona", label: "Cómo funciona" },
-  { href: "/#privacidad", label: "Privacidad" },
-  { href: "/soporte", label: "Soporte" },
-] as const;
-
-export const legalLinks = [
-  { href: "/ayuda", label: "Ayuda inmediata" },
-  { href: "/soporte", label: "Soporte" },
-  { href: "/privacidad", label: "Privacidad" },
-  { href: "/terminos", label: "Términos" },
-  { href: "/eliminar-cuenta", label: "Eliminar cuenta" },
-] as const;

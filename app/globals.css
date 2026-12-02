@@ -255,9 +255,52 @@ main {
   filter: brightness(1.12);
 }
 
+/* Idioma: el actual se marca con el subrayado terracota. */
+.lang-switch {
+  flex: none;
+  display: flex;
+}
+
+.lang-switch > * {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.lang-switch a:hover {
+  color: var(--warm);
+}
+
+.lang-switch [aria-current] {
+  color: var(--ink);
+  font-weight: 900;
+  text-decoration: underline 3px var(--terracotta);
+  text-underline-offset: 7px;
+}
+
 @media (max-width: 760px) {
   .site-nav {
     display: none;
+  }
+}
+
+/* En el teléfono solo cabe el idioma al que se puede cambiar. */
+@media (max-width: 520px) {
+  .site-header-inner {
+    gap: 6px;
+  }
+
+  .lang-switch [aria-current] {
+    display: none;
+  }
+
+  .help-pill {
+    padding: 0 18px;
   }
 }
 
