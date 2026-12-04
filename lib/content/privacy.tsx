@@ -70,7 +70,12 @@ function Spanish() {
             <tr>
               <td>Tu voz</td>
               <td>Si usas el micrófono (solo con cuenta)</td>
-              <td>Convertirla en texto mientras hablas. El audio no se guarda</td>
+              <td>Convertirla en texto mientras hablas, también al conversar por voz. El audio no se guarda</td>
+            </tr>
+            <tr>
+              <td>Respuestas de Luyasi leídas en voz alta</td>
+              <td>Al llegar cada respuesta si «Hablar al responder» está activo (viene activado; se apaga en «Mi espacio»), al tocar el altavoz o al conversar por voz</td>
+              <td>Convertir en voz el texto de la respuesta</td>
             </tr>
             <tr>
               <td>Créditos, compras y suscripción</td>
@@ -131,6 +136,10 @@ function Spanish() {
           <strong>Amazon Web Services</strong>: alojamiento, base de datos, inicio de sesión (Amazon Cognito), IA (Amazon
           Bedrock), voz a texto (Amazon Transcribe), texto a voz (Amazon Polly) y correo (Amazon SES). Tenemos activada la exclusión que impide
           que Amazon use el contenido para mejorar sus servicios de IA.
+        </li>
+        <li>
+          <strong>ElevenLabs</strong>: genera la voz de Luyasi. Recibe solo el texto de las respuestas de Luyasi que se
+          leen en voz alta, sin tu nombre, tu correo ni tu identificador. Nunca recibe tus mensajes.
         </li>
         <li>
           <strong>Apple y Google</strong>: verificación del dispositivo, inicio de sesión si eliges esas opciones y cobro de
@@ -316,7 +325,12 @@ function English() {
             <tr>
               <td>Your voice</td>
               <td>If you use the microphone (only with an account)</td>
-              <td>To turn it into text while you speak. The audio is not stored</td>
+              <td>To turn it into text while you speak, including in voice conversations. The audio is not stored</td>
+            </tr>
+            <tr>
+              <td>Luyasi’s responses read aloud</td>
+              <td>When each response arrives if “Speak replies” is on (on by default; you can turn it off in “My space”), when you tap the speaker, or in voice conversations</td>
+              <td>To turn the response text into speech</td>
             </tr>
             <tr>
               <td>Credits, purchases and subscription</td>
@@ -377,6 +391,10 @@ function English() {
           <strong>Amazon Web Services</strong>: hosting, database, sign-in (Amazon Cognito), AI (Amazon Bedrock), speech to
           text (Amazon Transcribe), text to speech (Amazon Polly) and email (Amazon SES). We have enabled the opt-out that
           prevents Amazon from using the content to improve its AI services.
+        </li>
+        <li>
+          <strong>ElevenLabs</strong>: generates Luyasi’s voice. It only receives the text of Luyasi’s responses that are
+          read aloud, without your name, email or identifier. It never receives your messages.
         </li>
         <li>
           <strong>Apple and Google</strong>: device verification, sign-in if you choose those options, and payment for in-app
