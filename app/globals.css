@@ -450,6 +450,133 @@ main {
   }
 }
 
+/* ---------- Modo voz ----------
+   Como en la app: el teléfono sobre un círculo de luz y una onda pequeña. */
+
+.voice {
+  max-width: calc(var(--max) + 2 * var(--gutter));
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 48px) var(--gutter) clamp(64px, 8vw, 112px);
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(32px, 6vw, 96px);
+  align-items: center;
+}
+
+.voice-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: clamp(20px, 3vw, 40px) 0;
+}
+
+.voice-stage::before {
+  content: "";
+  position: absolute;
+  width: min(100%, 440px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--tint);
+}
+
+.voice-stage .phone {
+  --w: 280px;
+  position: relative;
+}
+
+.voice-tag {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--warm);
+}
+
+.voice h2 {
+  margin-top: 14px;
+  font-size: clamp(2.1rem, 1.3rem + 2.8vw, 3.4rem);
+  line-height: 1.04;
+  color: var(--accent);
+  max-width: 13ch;
+}
+
+.voice-lede {
+  margin-top: 20px;
+  max-width: 38ch;
+  font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.3rem);
+  line-height: 1.5;
+}
+
+.voice-points {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+  max-width: 40ch;
+}
+
+.voice-points li {
+  font-size: 1.08rem;
+  line-height: 1.45;
+}
+
+.voice-fine {
+  margin-top: 24px;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.wave {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 22px;
+}
+
+.wave span {
+  width: 4px;
+  height: 100%;
+  border-radius: 2px;
+  background: var(--accent);
+  transform: scaleY(0.45);
+}
+
+.wave span:nth-child(even) {
+  transform: scaleY(0.75);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wave span {
+    animation: wave 0.9s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes wave {
+  from {
+    transform: scaleY(0.25);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@media (max-width: 860px) {
+  .voice {
+    grid-template-columns: 1fr;
+    padding-top: 8px;
+  }
+
+  .voice-copy {
+    order: -1;
+  }
+
+  .voice-stage .phone {
+    --w: 250px;
+  }
+}
+
 /* ---------- Dentro de la app ---------- */
 
 .inside {

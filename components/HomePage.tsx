@@ -11,6 +11,17 @@ import { localePath, type Locale } from "@/lib/i18n";
 const shots = ["chat", "reflexionar", "biblioteca"] as const;
 const doodles = [PhoneDoodle, SwitchDoodle, NoAdsDoodle, DoorDoodle];
 
+/** La onda del modo voz de la app: barras que suben y bajan. */
+function Wave() {
+  return (
+    <span className="wave" aria-hidden="true">
+      {Array.from({ length: 7 }, (_, i) => (
+        <span key={i} style={{ animationDelay: `${(i % 4) * -0.18}s` }} />
+      ))}
+    </span>
+  );
+}
+
 export function HomePage({ locale }: { locale: Locale }) {
   const t = homeCopy[locale];
   return (
@@ -34,6 +45,26 @@ export function HomePage({ locale }: { locale: Locale }) {
             alt={t.heroAlt}
             priority
           />
+        </div>
+      </section>
+
+      <section className="voice" id="voz" aria-labelledby="voice-title">
+        <div className="voice-stage">
+          <Phone shot="voz" alt={t.voiceAlt} />
+        </div>
+        <div className="voice-copy">
+          <p className="voice-tag">
+            <Wave />
+            {t.voiceTag}
+          </p>
+          <h2 id="voice-title">{t.voiceTitle}</h2>
+          <p className="voice-lede">{t.voiceText}</p>
+          <ul className="voice-points">
+            {t.voicePoints.map((text) => (
+              <li key={text}>{text}</li>
+            ))}
+          </ul>
+          <p className="voice-fine">{t.voiceFine}</p>
         </div>
       </section>
 
