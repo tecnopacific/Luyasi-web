@@ -15,11 +15,11 @@ const countries = catalog.countries;
 const copy = {
   es: {
     country: "Tu país",
-    note: "Estamos verificando cada número antes del lanzamiento. Si una línea no responde, llama a emergencias.",
+    note: "Números verificados en fuentes oficiales en diciembre de 2026. Si una línea no responde, llama a emergencias.",
   },
   en: {
     country: "Your country",
-    note: "We are verifying every number before launch. If a line doesn’t answer, call emergency services.",
+    note: "Numbers verified with official sources in December 2026. If a line doesn’t answer, call emergency services.",
   },
 } satisfies Record<Locale, unknown>;
 

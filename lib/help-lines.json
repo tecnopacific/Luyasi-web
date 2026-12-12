@@ -1,7 +1,7 @@
 {
-  "version": "2026-11-11",
-  "verified": false,
-  "note": "Números de referencia. Deben verificarse antes del lanzamiento (protocolo del brief, punto 9).",
+  "version": "2026-12-12",
+  "verified": true,
+  "note": "Verificados el 2026-12-12 en fuentes oficiales: minsalud.gov.co (106), bogota.gov.co (123), gob.mx/conasama (Línea de la Vida), sanidad.gob.es (024), argentina.gob.ar (911, 135, 0800 999 0091), minsal.cl (*4141), 988lifeline.org (988, opción 2 en español).",
   "countries": [
     {
       "code": "CO",
@@ -14,15 +14,9 @@
       },
       "lines": [
         {
-          "name": "Salud mental",
-          "number": "192 opción 4",
-          "detail": "Ministerio de Salud y Protección Social",
-          "dial": "192"
-        },
-        {
           "name": "Línea 106",
           "number": "106",
-          "detail": "Escucha y orientación en Bogotá"
+          "detail": "Salud mental, gratuita y 24 horas, en todo el país"
         }
       ]
     },
@@ -39,7 +33,7 @@
         {
           "name": "Línea de la Vida",
           "number": "800 911 2000",
-          "detail": "Atención las 24 horas, gratuita"
+          "detail": "Salud mental, gratuita y 24 horas"
         }
       ]
     },
@@ -71,14 +65,14 @@
       },
       "lines": [
         {
-          "name": "Asistencia al Suicida",
-          "number": "0800 345 1435",
-          "detail": "Línea nacional gratuita"
+          "name": "Salud mental",
+          "number": "0800 999 0091",
+          "detail": "Ministerio de Salud, gratuita y 24 horas"
         },
         {
           "name": "Línea 135",
           "number": "135",
-          "detail": "CABA y Gran Buenos Aires"
+          "detail": "Asistencia al suicida, CABA y Gran Buenos Aires"
         }
       ]
     },
@@ -95,7 +89,7 @@
         {
           "name": "Prevención del suicidio",
           "number": "*4141",
-          "detail": "Ministerio de Salud, 24 horas"
+          "detail": "Ministerio de Salud, 24 horas, desde celulares"
         }
       ]
     },
@@ -112,7 +106,7 @@
         {
           "name": "Línea 988",
           "number": "988",
-          "detail": "Crisis y suicidio, opción en español"
+          "detail": "Crisis y suicidio; marca 2 para español"
         }
       ]
     }
