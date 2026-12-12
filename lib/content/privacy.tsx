@@ -88,6 +88,11 @@ function Spanish() {
               <td>Llevar tu saldo y aplicar tus compras. No recibimos los datos de tu tarjeta</td>
             </tr>
             <tr>
+              <td>Reportes de respuestas: el texto de Luyasi que reportas, el motivo y tu comentario si lo escribes</td>
+              <td>Si tocas «Reportar respuesta»</td>
+              <td>Revisar y mejorar las respuestas de Luyasi. No se asocian a tu cuenta ni a tu identificador</td>
+            </tr>
+            <tr>
               <td>Aviso de que hubo una situación de riesgo, sin su contenido</td>
               <td>Si la protección se activa</td>
               <td>Comprobar que la protección funciona</td>
@@ -193,6 +198,10 @@ function Spanish() {
             <tr>
               <td>Audio que dictas</td>
               <td>No se guarda</td>
+            </tr>
+            <tr>
+              <td>Reportes de respuestas</td>
+              <td>1 año; después se borran solos</td>
             </tr>
             <tr>
               <td>Correos que nos escribes a soporte o privacidad</td>
@@ -348,6 +357,11 @@ function English() {
               <td>To keep your balance and apply your purchases. We do not receive your card details</td>
             </tr>
             <tr>
+              <td>Response reports: the Luyasi text you report, the reason and your comment if you write one</td>
+              <td>If you tap “Reportar respuesta” (Report response)</td>
+              <td>To review and improve Luyasi’s responses. They are not linked to your account or identifier</td>
+            </tr>
+            <tr>
               <td>Notice that a risk situation occurred, without its content</td>
               <td>If the protection is triggered</td>
               <td>To check that the protection works</td>
@@ -452,6 +466,10 @@ function English() {
             <tr>
               <td>Audio you dictate</td>
               <td>Not stored</td>
+            </tr>
+            <tr>
+              <td>Response reports</td>
+              <td>1 year; then they are deleted automatically</td>
             </tr>
             <tr>
               <td>Emails you send to support or privacy</td>
