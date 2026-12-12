@@ -76,7 +76,7 @@ export const chrome = {
     mainNav: "Principal",
     nav: [
       ["/#como-funciona", "Cómo funciona"],
-      ["/#privacidad", "Privacidad"],
+      ["/privacidad", "Privacidad"],
       ["/soporte", "Soporte"],
     ],
     help: "Ayuda",
@@ -114,7 +114,7 @@ export const chrome = {
     mainNav: "Main",
     nav: [
       ["/#como-funciona", "How it works"],
-      ["/#privacidad", "Privacy"],
+      ["/privacidad", "Privacy"],
       ["/soporte", "Support"],
     ],
     help: "Help",
