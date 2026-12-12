@@ -55,12 +55,17 @@ function Spanish() {
             <tr>
               <td>Preferencia espiritual</td>
               <td>Si decides indicarla</td>
-              <td>Acompañarte desde tu tradición, o con lenguaje abierto</td>
+              <td>Acompañarte desde tu tradición, o con lenguaje abierto. Se guarda solo en tu teléfono y viaja con cada mensaje; no la guardamos en nuestros servidores</td>
             </tr>
             <tr>
               <td>País</td>
-              <td>Cuando lo eliges</td>
-              <td>Mostrarte las líneas de ayuda correctas</td>
+              <td>Cuando lo eliges en Ayuda; si no lo eliges, se toma la región de tu teléfono</td>
+              <td>Mostrarte las líneas de ayuda correctas. Se guarda solo en tu teléfono; no nos lo envía</td>
+            </tr>
+            <tr>
+              <td>Preferencias de la app: apariencia, tamaño de letra y voz de Luyasi</td>
+              <td>Cuando las eliges</td>
+              <td>Mostrarte la app como prefieres. Se guardan solo en tu teléfono; la voz elegida acompaña cada petición de audio</td>
             </tr>
             <tr>
               <td>Mensajes, intenciones de oración y preguntas sobre lecturas</td>
@@ -103,7 +108,7 @@ function Spanish() {
       </p>
       <ul>
         <li>Indicar tu preferencia espiritual, tu nombre o guardar el historial es siempre opcional. Puedes usar Luyasi sin hacerlo.</li>
-        <li>Solo tratamos estos datos con tu autorización expresa, que das al aceptar esta política en la app, y puedes retirarla en cualquier momento.</li>
+        <li>Solo tratamos estos datos con tu autorización expresa, que das al tocar «Acepto y empiezo» la primera vez que abres la app (y de nuevo al crear una cuenta), y puedes retirarla en cualquier momento.</li>
         <li>Están cifrados en nuestros servidores y no se usan para ningún otro fin.</li>
       </ul>
       <p>
@@ -134,7 +139,7 @@ function Spanish() {
       <ul>
         <li>
           <strong>Amazon Web Services</strong>: alojamiento, base de datos, inicio de sesión (Amazon Cognito), IA (Amazon
-          Bedrock), voz a texto (Amazon Transcribe), texto a voz (Amazon Polly) y correo (Amazon SES). Tenemos activada la exclusión que impide
+          Bedrock), voz a texto (Amazon Transcribe), texto a voz de respaldo (Amazon Polly) y correo (Amazon SES). Tenemos activada la exclusión que impide
           que Amazon use el contenido para mejorar sus servicios de IA.
         </li>
         <li>
@@ -310,12 +315,17 @@ function English() {
             <tr>
               <td>Spiritual preference</td>
               <td>If you choose to state it</td>
-              <td>To accompany you from your tradition, or with open language</td>
+              <td>To accompany you from your tradition, or with open language. It is stored only on your phone and sent with each message; we do not store it on our servers</td>
             </tr>
             <tr>
               <td>Country</td>
-              <td>When you choose it</td>
-              <td>To show you the right help lines</td>
+              <td>When you choose it in Help; if you don’t, your phone’s region is used</td>
+              <td>To show you the right help lines. It is stored only on your phone; it is not sent to us</td>
+            </tr>
+            <tr>
+              <td>App preferences: appearance, text size and Luyasi’s voice</td>
+              <td>When you choose them</td>
+              <td>To show the app the way you prefer. They are stored only on your phone; the chosen voice goes with each audio request</td>
             </tr>
             <tr>
               <td>Messages, prayer intentions and questions about readings</td>
@@ -358,7 +368,7 @@ function English() {
       </p>
       <ul>
         <li>Stating your spiritual preference or your name, or saving history, is always optional. You can use Luyasi without doing so.</li>
-        <li>We only process this data with your express authorization, which you give by accepting this policy in the app, and you can withdraw it at any time.</li>
+        <li>We only process this data with your express authorization, which you give by tapping “Acepto y empiezo” (I accept and start) the first time you open the app (and again when you create an account), and you can withdraw it at any time.</li>
         <li>It is encrypted on our servers and is not used for any other purpose.</li>
       </ul>
       <p>
@@ -389,7 +399,7 @@ function English() {
       <ul>
         <li>
           <strong>Amazon Web Services</strong>: hosting, database, sign-in (Amazon Cognito), AI (Amazon Bedrock), speech to
-          text (Amazon Transcribe), text to speech (Amazon Polly) and email (Amazon SES). We have enabled the opt-out that
+          text (Amazon Transcribe), backup text to speech (Amazon Polly) and email (Amazon SES). We have enabled the opt-out that
           prevents Amazon from using the content to improve its AI services.
         </li>
         <li>

@@ -60,7 +60,7 @@ export const homeCopy = {
     yoursTitle: "Lo que cuentas es tuyo",
     privacyLink: "Leer la política de privacidad",
     yours: [
-      "Sin cuenta, tus conversaciones se quedan en tu teléfono.",
+      "Sin historial, tus conversaciones no se guardan: se borran al cerrar la app.",
       "El historial se guarda solo si tú lo activas.",
       "Nada de publicidad ni de entrenar IA con lo que cuentas.",
       "Borras tu cuenta desde la app cuando quieras.",
@@ -127,7 +127,7 @@ export const homeCopy = {
     yoursTitle: "What you share is yours",
     privacyLink: "Read the privacy policy",
     yours: [
-      "Without an account, your conversations stay on your phone.",
+      "Without history turned on, your conversations aren’t saved: they’re gone when you close the app.",
       "History is saved only if you turn it on.",
       "No ads, and no training AI on what you share.",
       "Delete your account from the app whenever you want.",

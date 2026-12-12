@@ -15,7 +15,7 @@ export const site = {
     website: "https://www.tecnopacific.com/",
     location: "Buenaventura, Valle del Cauca, Colombia",
   },
-  legalUpdated: "2026-12-04",
+  legalUpdated: "2026-12-12",
   appStoreUrl: "",
   playStoreUrl: "",
 } as const;

@@ -82,7 +82,7 @@ function Spanish() {
       <h2 id="contenido">Lo que genera Luyasi</h2>
       <ul>
         <li>Las respuestas, oraciones y reflexiones se generan con IA y pueden contener errores. Úsalas con tu propio criterio.</li>
-        <li>Las oraciones y reflexiones siempre llevan la etiqueta «creada por Luyasi»: no son textos tradicionales ni oficiales de ninguna religión.</li>
+        <li>Las oraciones y reflexiones las escribe Luyasi, una IA: no son textos tradicionales ni oficiales de ninguna religión.</li>
         <li>
           Los textos de la biblioteca proceden de ediciones verificadas, indicadas en cada lectura. Luyasi no debe citar
           textos sagrados fuera de ese catálogo; si lo hace, no tomes la cita como exacta.
@@ -217,7 +217,7 @@ function English() {
       <h2 id="contenido">What Luyasi generates</h2>
       <ul>
         <li>Responses, prayers and reflections are generated with AI and may contain errors. Use them with your own judgment.</li>
-        <li>Prayers and reflections always carry the label “creada por Luyasi” (created by Luyasi): they are not traditional or official texts of any religion.</li>
+        <li>Prayers and reflections are written by Luyasi, an AI: they are not traditional or official texts of any religion.</li>
         <li>
           The library’s texts come from verified editions, indicated in each reading. Luyasi should not quote sacred texts
           from outside that catalog; if it does, do not take the quote as exact.
