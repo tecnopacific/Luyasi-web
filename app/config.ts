@@ -16,6 +16,13 @@ export const site = {
     location: "Buenaventura, Valle del Cauca, Colombia",
   },
   legalUpdated: "2026-12-12",
+  // Redes de Luyasi (enviadas por TecnoPacific el 2026-12-16), sin parámetros de rastreo.
+  social: [
+    { name: "Instagram", url: "https://www.instagram.com/luyasiapp/" },
+    { name: "TikTok", url: "https://www.tiktok.com/@luyasi.com" },
+    { name: "Facebook", url: "https://www.facebook.com/profile.php?id=61597389365221" },
+    { name: "YouTube", url: "https://www.youtube.com/@luyasiapp" },
+  ],
   appStoreUrl: "",
   playStoreUrl: "",
 } as const;

@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { site } from "@/app/config";
 import { chrome, localeOf, localePath } from "@/lib/i18n";
 import { AbrazoMark, LEFT_ARC, RIGHT_ARC } from "./Abrazo";
+import { SocialLinks } from "./SocialLinks";
 import { StoreLinks } from "./StoreLinks";
 
 // El abrazo del inicio vuelve al final: los dos arcos, en el tono del fondo,
@@ -32,6 +33,7 @@ export function SiteFooter() {
           </Link>
           <p className="footer-tagline">{t.footer.tagline}</p>
           <StoreLinks locale={locale} height={44} className="footer-stores" />
+          <SocialLinks label={t.footer.social} on={locale === "en" ? "on" : "en"} />
         </div>
 
         {groups.map((group) => (

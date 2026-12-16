@@ -99,6 +99,7 @@ export const chrome = {
       disclaimer:
         "Luyasi es una inteligencia artificial. No es un guía religioso ni un terapeuta, y no sustituye la atención médica, psicológica ni de emergencias.",
       productBy: "Un producto de",
+      social: "Luyasi en redes sociales",
     },
     notFound: {
       documentTitle: "Página no encontrada | Luyasi",
@@ -138,6 +139,7 @@ export const chrome = {
       disclaimer:
         "Luyasi is an artificial intelligence. It is not a religious guide or a therapist, and it does not replace medical, psychological or emergency care.",
       productBy: "A product by",
+      social: "Luyasi on social media",
     },
     notFound: {
       documentTitle: "Page not found | Luyasi",
